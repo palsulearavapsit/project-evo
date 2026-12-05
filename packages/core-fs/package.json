@@ -1,0 +1,10 @@
+{
+  "name": "@project-evo/core-fs",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "pdf-parse": "^2.4.5",
+    "zod": "^4.6.7"
+  }
+}

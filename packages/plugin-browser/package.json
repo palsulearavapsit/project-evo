@@ -1,0 +1,9 @@
+{
+  "name": "@project-evo/browser",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "playwright": "^1.65.2"
+  }
+}

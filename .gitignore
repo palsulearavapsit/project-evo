@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.gguf
+fine-tune/outputs/
+fine-tune/llama-cpp/
+fine-tune/llama-bin/
+fine-tune/.venv/
